@@ -6,182 +6,181 @@ METHOD:PUBLISH
 X-WR-CALNAME:Ann Arbor NOAA Weather
 X-WR-CALDESC:Hourly refreshed NOAA/NWS forecast for Ann Arbor, Michigan
 BEGIN:VEVENT
-UID:ann-arbor-weather-20261215-night@github-pages-feed
-DTSTAMP:20261216T010239Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:19°F ☁️ Night: Mostly Cloudy
-LOCATION:Ann Arbor\, MI
-DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 19°F\nConditions: Mostly Cloudy\nWind: W 5 mph\n\nMostly cloudy
- . Low around 19\, with temperatures rising to around 21 overnight. West w
- ind around 5 mph.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ann-arbor-weather-20261216-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:33°F ☀️ Day: Mostly Sunny
+SUMMARY:32°F ☀️ Day: Sunny
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
- ature: 33°F\nConditions: Mostly Sunny\nWind: WSW 7 mph\n\nMostly sunny. 
- High near 33\, with temperatures falling to around 29 in the afternoon. W
- est southwest wind around 7 mph.
+ ature: 32°F\nConditions: Sunny\nWind: WSW 7 mph\n\nSunny. High near 32\,
+  with temperatures falling to around 28 in the afternoon. West southwest 
+ wind around 7 mph.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261216-night@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:14°F ☁️ Night: Partly Cloudy
+SUMMARY:13°F ☁️ Night: Partly Cloudy
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 14°F\nConditions: Partly Cloudy\nWind: SSW 6 mph\n\nPartly clou
- dy. Low around 14\, with temperatures rising to around 17 overnight. Sout
+ erature: 13°F\nConditions: Partly Cloudy\nWind: SSW 6 mph\n\nPartly clou
+ dy. Low around 13\, with temperatures rising to around 18 overnight. Sout
  h southwest wind around 6 mph.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261217-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:34°F ❄️ Day: Chance Light Snow
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
- ature: 34°F\nConditions: Chance Light Snow\nWind: S 7 mph\n\nA chance of
-  snow between 7am and 4pm\, then a chance of rain and snow. Mostly cloudy
- \, with a high near 34. South wind around 7 mph. Chance of precipitation 
- is 30%. New snow accumulation of less than half an inch possible.
+ ature: 34°F\nConditions: Chance Light Snow\nWind: SSE 7 mph\n\nA chance 
+ of snow after 7am. Mostly cloudy\, with a high near 34. South southeast w
+ ind around 7 mph. Chance of precipitation is 40%. Little or no snow accum
+ ulation expected.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261217-night@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:24°F ❄️ Night: Chance Rain And Snow
+SUMMARY:24°F ❄️ Night: Chance Light Snow
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 24°F\nConditions: Chance Rain And Snow\nWind: WSW 6 mph\n\nA ch
- ance of rain and snow before 1am. Mostly cloudy\, with a low around 24. W
- est southwest wind around 6 mph. Chance of precipitation is 30%. New snow
-  accumulation of less than half an inch possible.
+ erature: 24°F\nConditions: Chance Light Snow\nWind: WSW 3 to 7 mph\n\nA 
+ chance of snow before 1am. Mostly cloudy\, with a low around 24. West sou
+ thwest wind 3 to 7 mph. Chance of precipitation is 30%. New snow accumula
+ tion of less than half an inch possible.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261218-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:34°F ☁️ Day: Mostly Cloudy
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
  ature: 34°F\nConditions: Mostly Cloudy\nWind: WNW 5 to 8 mph\n\nMostly c
- loudy\, with a high near 34.
+ loudy\, with a high near 34. West northwest wind 5 to 8 mph.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261218-night@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:23°F ☁️ Night: Mostly Cloudy
+SUMMARY:17°F ☁️ Night: Mostly Cloudy
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 23°F\nConditions: Mostly Cloudy\nWind: WNW 0 to 3 mph\n\nMostly
-  cloudy\, with a low around 23.
+ erature: 17°F\nConditions: Mostly Cloudy\nWind: W 1 to 5 mph\n\nMostly c
+ loudy\, with a low around 17.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261219-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:33°F ❄️ Day: Partly Sunny then Slight Chance Light Snow
+SUMMARY:33°F ☀️ Day: Partly Sunny
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
- ature: 33°F\nConditions: Partly Sunny then Slight Chance Light Snow\nWin
- d: SW 1 to 9 mph\n\nA slight chance of snow after 1pm. Partly sunny\, wit
- h a high near 33.
+ ature: 33°F\nConditions: Partly Sunny\nWind: SW 1 to 9 mph\n\nPartly sun
+ ny\, with a high near 33.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261219-night@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:23°F ❄️ Night: Slight Chance Light Snow
+SUMMARY:23°F ❄️ Night: Chance Light Snow
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 23°F\nConditions: Slight Chance Light Snow\nWind: SSW 12 mph\n\
- nA slight chance of snow. Mostly cloudy\, with a low around 23.
+ erature: 23°F\nConditions: Chance Light Snow\nWind: SSW 13 mph\n\nA chan
+ ce of snow after 7pm. Mostly cloudy\, with a low around 23.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261220-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:38°F ❄️ Day: Slight Chance Light Snow
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
- ature: 38°F\nConditions: Slight Chance Light Snow\nWind: SW 14 mph\n\nA 
- slight chance of snow before 4pm\, then a slight chance of rain and snow.
-  Mostly cloudy\, with a high near 38.
+ ature: 38°F\nConditions: Slight Chance Light Snow\nWind: SW 15 mph\n\nA 
+ slight chance of snow before 7am\, then a slight chance of rain between 1
+ pm and 4pm\, then a slight chance of rain and snow. Mostly cloudy\, with 
+ a high near 38.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261220-night@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:27°F ❄️ Night: Slight Chance Rain And Snow then Mostly Cloudy
+SUMMARY:25°F ❄️ Night: Slight Chance Rain And Snow then Mostly Cloudy
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 27°F\nConditions: Slight Chance Rain And Snow then Mostly Cloud
- y\nWind: W 8 to 13 mph\n\nA slight chance of rain and snow before 7pm. Mo
- stly cloudy\, with a low around 27.
+ erature: 25°F\nConditions: Slight Chance Rain And Snow then Mostly Cloud
+ y\nWind: WSW 6 to 14 mph\n\nA slight chance of rain and snow before 7pm. 
+ Mostly cloudy\, with a low around 25.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261221-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:39°F ☀️ Day: Partly Sunny
+SUMMARY:40°F ☀️ Day: Partly Sunny
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
- ature: 39°F\nConditions: Partly Sunny\nWind: SW 9 mph\n\nPartly sunny\, 
- with a high near 39.
+ ature: 40°F\nConditions: Partly Sunny\nWind: SW 5 to 8 mph\n\nPartly sun
+ ny\, with a high near 40.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261221-night@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:30°F ☁️ Night: Mostly Cloudy
+SUMMARY:31°F ☁️ Night: Mostly Cloudy
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
- erature: 30°F\nConditions: Mostly Cloudy\nWind: SSW 9 mph\n\nMostly clou
- dy\, with a low around 30.
+ erature: 31°F\nConditions: Mostly Cloudy\nWind: S 10 mph\n\nMostly cloud
+ y\, with a low around 31.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-weather-20261222-day@github-pages-feed
-DTSTAMP:20261216T010239Z
+DTSTAMP:20261216T121748Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:48°F 🌧️ Day: Mostly Cloudy then Slight Chance Light Rain
+SUMMARY:50°F 🌧️ Day: Mostly Cloudy then Slight Chance Light Rain
 LOCATION:Ann Arbor\, MI
 DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Day\nTemper
- ature: 48°F\nConditions: Mostly Cloudy then Slight Chance Light Rain\nWi
- nd: SSW 13 mph\n\nA slight chance of rain after 1pm. Mostly cloudy\, with
-  a high near 48.
+ ature: 50°F\nConditions: Mostly Cloudy then Slight Chance Light Rain\nWi
+ nd: SSW 12 mph\n\nA slight chance of rain after 1pm. Mostly cloudy\, with
+  a high near 50.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-weather-20261222-night@github-pages-feed
+DTSTAMP:20261216T121748Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:39°F 🌧️ Night: Light Rain Likely
+LOCATION:Ann Arbor\, MI
+DESCRIPTION:NOAA forecast for Ann Arbor\, MI\nForecast period: Night\nTemp
+ erature: 39°F\nConditions: Light Rain Likely\nWind: SSW 12 mph\n\nRain l
+ ikely. Mostly cloudy\, with a low around 39.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
